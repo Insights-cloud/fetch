@@ -1,0 +1,35 @@
+ title = " this is title of article";
+     desc = " Open Graph tags to ensure the highest quality posts on Facebook. Here's an example of content formatted with Open Graph tags for optimal display on Facebook. Insights cloud is a Global Expert Network uncovering true value by connecting top professionals with industry experts. We provide our clients with fast access to untapped knowledge by connecting them with specialists in industry.  ";
+
+
+    const html = `
+      <!-- Twitter / X: Explicit tags for reliable previews -->
+      <meta name="twitter:card" content="ummary_large_image" />
+      <meta name="twitter:title" content="${title}" />
+      <meta name="twitter:description" content="${desc}" />
+      <meta name="twitter:image" content="https://res.cloudinary.com/doskvcjhl/image/upload/v1767502150/CDq-WoH8_400x400_wce1u1.jpg" />
+      <meta name="twitter:image:alt" content="Insights Cloud – Expert Network & Outsourcing Consultancy" />
+
+      <!-- Open Graph Meta Tags for Social Sharing (LinkedIn-optimized) -->
+      <meta property="og:title" content="${title}" />
+      <meta property="og:description" content="${desc}" />
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://sites.google.com/view/insightscloud/home" />
+      <meta property="og:site_name" content="Insights Cloud" />
+      
+      <!-- OG Image: Use a high-quality, properly sized image (1200×630px recommended for LinkedIn) -->
+      <meta property="og:image" content="https://res.cloudinary.com/doskvcjhl/image/upload/v1767502150/CDq-WoH8_400x400_wce1u1.jpg" />
+      <meta property="og:image:width" content="630" />
+      <meta property="og:image:height" content="1200" />
+      <meta property="og:image:alt" content="Insights Cloud – Expert network  & Outsourcing Consultancy" />
+      
+      <!-- Optional but helpful for LinkedIn: Article metadata -->
+      <meta property="article:section" content="Consulting" />
+      
+      <!-- Ensure proper character encoding and viewport -->
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <script>location.replace("https://sites.google.com/view/insightscloud/social-cloud")</script>
+     
+      `;
+    return new Response(html, { headers: { "Content-Type": "text/html" } });
